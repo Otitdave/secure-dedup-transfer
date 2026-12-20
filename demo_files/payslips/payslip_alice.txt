@@ -1,0 +1,6 @@
+ACME LTD - MONTHLY PAYSLIP
+Employee: Alice
+Period: 2026-11
+Department: Operations
+Annual salary (CAD): 87250
+This document is confidential.

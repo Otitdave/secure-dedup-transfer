@@ -1,0 +1,316 @@
+{
+ "link_mbps": 100.0,
+ "dataset": {
+  "total_bytes": 51333720,
+  "overlap_pct": 31.04,
+  "users": 5,
+  "files": 40
+ },
+ "trials": {
+  "plain": [
+   {
+    "sent": 51385890,
+    "storage": 51333720,
+    "time": 5.7196889000042574,
+    "timing": {
+     "chunk": 0.04155710003396962,
+     "crypto": 0.0,
+     "network": 5.666915699985111
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 803,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      144
+     ],
+     "shared": [
+      212,
+      212
+     ]
+    }
+   },
+   {
+    "sent": 51385890,
+    "storage": 51333720,
+    "time": 5.5151707000040915,
+    "timing": {
+     "chunk": 0.03449759999057278,
+     "crypto": 0.0,
+     "network": 5.470262199596618
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 803,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      144
+     ],
+     "shared": [
+      212,
+      212
+     ]
+    }
+   },
+   {
+    "sent": 51385890,
+    "storage": 51333720,
+    "time": 5.436215399997309,
+    "timing": {
+     "chunk": 0.03052759998536203,
+     "crypto": 0.0,
+     "network": 5.395679400025983
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 803,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      144
+     ],
+     "shared": [
+      212,
+      212
+     ]
+    }
+   },
+   {
+    "sent": 51385890,
+    "storage": 51333720,
+    "time": 5.267580100000487,
+    "timing": {
+     "chunk": 0.02568720003182534,
+     "crypto": 0.0,
+     "network": 5.23358470009407
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 803,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared": [
+      212,
+      212
+     ],
+     "shared_edited": [
+      144,
+      144
+     ]
+    }
+   },
+   {
+    "sent": 51385890,
+    "storage": 51333720,
+    "time": 5.421507399980328,
+    "timing": {
+     "chunk": 0.022767100075725466,
+     "crypto": 0.0,
+     "network": 5.391832099863677
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 803,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared": [
+      212,
+      212
+     ],
+     "shared_edited": [
+      144,
+      144
+     ]
+    }
+   }
+  ],
+  "ce": [
+   {
+    "sent": 38837280,
+    "storage": 38666196,
+    "time": 5.06386680000287,
+    "timing": {
+     "chunk": 0.039207200054079294,
+     "crypto": 0.6484482000378193,
+     "network": 4.347057899765787
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      79
+     ],
+     "shared": [
+      212,
+      80
+     ]
+    }
+   },
+   {
+    "sent": 38837280,
+    "storage": 38666196,
+    "time": 5.008223500015447,
+    "timing": {
+     "chunk": 0.031246700033079833,
+     "crypto": 0.6194756999466335,
+     "network": 4.333927599960589
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      66
+     ],
+     "shared": [
+      212,
+      93
+     ]
+    }
+   },
+   {
+    "sent": 38837280,
+    "storage": 38666196,
+    "time": 5.020206400004099,
+    "timing": {
+     "chunk": 0.040207799946074374,
+     "crypto": 0.5825763000611914,
+     "network": 4.367485900074826
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      79
+     ],
+     "shared": [
+      212,
+      80
+     ]
+    }
+   },
+   {
+    "sent": 38837280,
+    "storage": 38666196,
+    "time": 5.304103500006022,
+    "timing": {
+     "chunk": 0.025286299947765656,
+     "crypto": 0.8020433000201592,
+     "network": 4.458292200230062
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared": [
+      212,
+      72
+     ],
+     "shared_edited": [
+      144,
+      87
+     ]
+    }
+   },
+   {
+    "sent": 38837280,
+    "storage": 38666196,
+    "time": 4.8194567000173265,
+    "timing": {
+     "chunk": 0.020169500014162622,
+     "crypto": 0.45720019994769245,
+     "network": 4.325564899860183
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared": [
+      212,
+      87
+     ],
+     "shared_edited": [
+      144,
+      72
+     ]
+    }
+   }
+  ]
+ },
+ "summary": {
+  "plain": {
+   "sent": 51385890,
+   "storage": 51333720,
+   "time": 5.472032499997295,
+   "time_sd": 0.16494774249199606,
+   "timing": {
+    "chunk": 0.031007320023491047,
+    "crypto": 0.0,
+    "network": 5.431654819913092
+   }
+  },
+  "ce": {
+   "sent": 38837280,
+   "storage": 38666196,
+   "time": 5.043171380009153,
+   "time_sd": 0.17342928985706904,
+   "timing": {
+    "chunk": 0.031223499999032355,
+    "crypto": 0.6219487400026992,
+    "network": 4.366465699978289
+   }
+  },
+  "bandwidth_saved_pct": 24.420341848705938,
+  "storage_saved_pct": 24.676808927932747,
+  "time_overhead_pct": -7.837327720337073,
+  "per_kind_ce": {
+   "unique": [
+    447,
+    447
+   ],
+   "shared_edited": [
+    144,
+    79
+   ],
+   "shared": [
+    212,
+    80
+   ]
+  }
+ }
+}

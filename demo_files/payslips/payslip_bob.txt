@@ -1,0 +1,6 @@
+ACME LTD - MONTHLY PAYSLIP
+Employee: Bob
+Period: 2026-11
+Department: Operations
+Annual salary (CAD): 123456
+This document is confidential.

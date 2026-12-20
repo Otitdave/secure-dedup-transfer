@@ -1,0 +1,6 @@
+__pycache__/
+data/
+server_storage/
+client_data/
+downloads/
+keyserver_rsa.pem

@@ -1,0 +1,20 @@
+E1000: true=199304 found=199304 guesses=149305 63.40s
+E1001: true=51674 found=51674 guesses=1675 0.63s
+E1002: true=56065 found=56065 guesses=6066 2.37s
+E1003: true=113139 found=113139 guesses=63140 23.34s
+E1004: true=179639 found=179639 guesses=129640 50.85s
+E1005: true=74614 found=74614 guesses=24615 8.81s
+E1006: true=69670 found=69670 guesses=19671 7.31s
+E1007: true=81546 found=81546 guesses=31547 12.39s
+E1008: true=196693 found=196693 guesses=146694 61.58s
+E1009: true=117536 found=117536 guesses=67537 26.78s
+{
+ "victims": 10,
+ "recovered": 10,
+ "total_guesses": 639890,
+ "total_seconds": 257.4557170999906,
+ "guesses_per_minute": 149126.2281236846,
+ "mean_seconds_per_victim": 25.74557170999906,
+ "search_space": 150001,
+ "batch": 1
+}

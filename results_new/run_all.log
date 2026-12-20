@@ -1,0 +1,101 @@
+== 1. main comparison, loopback, no key-server limit
+trial 0 plain     sent= 49.01 MB ks=   0.0 KB storage= 48.96 MB time=0.19s chunks 803/803
+trial 0 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=0.68s chunks 606/803
+trial 0 ce-cdc    sent= 34.56 MB ks=   0.0 KB storage= 34.41 MB time=1.63s chunks 538/779
+trial 0 sa-fixed  sent= 37.04 MB ks= 816.8 KB storage= 36.87 MB time=7.88s chunks 606/803
+trial 0 sa-cdc    sent= 34.56 MB ks= 792.4 KB storage= 34.41 MB time=8.70s chunks 538/779
+trial 1 plain     sent= 49.01 MB ks=   0.0 KB storage= 48.96 MB time=0.23s chunks 803/803
+trial 1 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=0.83s chunks 606/803
+trial 1 ce-cdc    sent= 34.56 MB ks=   0.0 KB storage= 34.41 MB time=1.71s chunks 538/779
+trial 1 sa-fixed  sent= 37.04 MB ks= 816.8 KB storage= 36.87 MB time=9.55s chunks 606/803
+trial 1 sa-cdc    sent= 34.56 MB ks= 792.4 KB storage= 34.41 MB time=9.17s chunks 538/779
+trial 2 plain     sent= 49.01 MB ks=   0.0 KB storage= 48.96 MB time=0.22s chunks 803/803
+trial 2 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=0.74s chunks 606/803
+trial 2 ce-cdc    sent= 34.56 MB ks=   0.0 KB storage= 34.41 MB time=1.66s chunks 538/779
+trial 2 sa-fixed  sent= 37.04 MB ks= 816.8 KB storage= 36.87 MB time=8.46s chunks 606/803
+trial 2 sa-cdc    sent= 34.56 MB ks= 792.4 KB storage= 34.41 MB time=9.23s chunks 538/779
+trial 3 plain     sent= 49.01 MB ks=   0.0 KB storage= 48.96 MB time=0.22s chunks 803/803
+trial 3 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=0.79s chunks 606/803
+trial 3 ce-cdc    sent= 34.56 MB ks=   0.0 KB storage= 34.41 MB time=1.62s chunks 538/779
+trial 3 sa-fixed  sent= 37.04 MB ks= 816.8 KB storage= 36.87 MB time=8.32s chunks 606/803
+trial 3 sa-cdc    sent= 34.56 MB ks= 792.4 KB storage= 34.41 MB time=9.25s chunks 538/779
+trial 4 plain     sent= 49.01 MB ks=   0.0 KB storage= 48.96 MB time=0.22s chunks 803/803
+trial 4 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=0.72s chunks 606/803
+trial 4 ce-cdc    sent= 34.56 MB ks=   0.0 KB storage= 34.41 MB time=1.63s chunks 538/779
+trial 4 sa-fixed  sent= 37.04 MB ks= 816.8 KB storage= 36.87 MB time=8.49s chunks 606/803
+trial 4 sa-cdc    sent= 34.56 MB ks= 792.4 KB storage= 34.41 MB time=9.18s chunks 538/779
+plain     sent  49.01 MB  stored  48.96 MB  time 0.22+-0.02s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 0.75+-0.06s  bw saved  24.4%  storage saved  24.7%
+ce-cdc    sent  34.56 MB  stored  34.41 MB  time 1.65+-0.04s  bw saved  29.5%  storage saved  29.7%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 8.54+-0.61s  bw saved  22.8%  storage saved  24.7%
+sa-cdc    sent  34.56 MB  stored  34.41 MB  time 9.10+-0.23s  bw saved  27.9%  storage saved  29.7%
+== 2. main comparison, 100 Mbps link, key server 100 req/s per client
+trial 0 plain     sent= 49.01 MB ks=   0.0 KB storage= 48.96 MB time=5.10s chunks 803/803
+trial 0 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=4.93s chunks 606/803
+trial 0 ce-cdc    sent= 34.56 MB ks=   0.0 KB storage= 34.41 MB time=5.16s chunks 538/779
+trial 0 sa-fixed  sent= 37.04 MB ks= 816.7 KB storage= 36.87 MB time=12.05s chunks 606/803
+trial 0 sa-cdc    sent= 34.56 MB ks= 792.3 KB storage= 34.41 MB time=12.35s chunks 538/779
+trial 1 plain     sent= 49.01 MB ks=   0.0 KB storage= 48.96 MB time=5.14s chunks 803/803
+trial 1 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=4.76s chunks 606/803
+trial 1 ce-cdc    sent= 34.56 MB ks=   0.0 KB storage= 34.41 MB time=5.19s chunks 538/779
+trial 1 sa-fixed  sent= 37.04 MB ks= 816.7 KB storage= 36.87 MB time=12.12s chunks 606/803
+trial 1 sa-cdc    sent= 34.56 MB ks= 792.3 KB storage= 34.41 MB time=12.21s chunks 538/779
+trial 2 plain     sent= 49.01 MB ks=   0.0 KB storage= 48.96 MB time=5.15s chunks 803/803
+trial 2 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=4.78s chunks 606/803
+trial 2 ce-cdc    sent= 34.56 MB ks=   0.0 KB storage= 34.41 MB time=5.20s chunks 538/779
+trial 2 sa-fixed  sent= 37.04 MB ks= 816.7 KB storage= 36.87 MB time=12.20s chunks 606/803
+trial 2 sa-cdc    sent= 34.56 MB ks= 792.3 KB storage= 34.41 MB time=12.34s chunks 538/779
+plain     sent  49.01 MB  stored  48.96 MB  time 5.13+-0.02s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 4.82+-0.10s  bw saved  24.4%  storage saved  24.7%
+ce-cdc    sent  34.56 MB  stored  34.41 MB  time 5.18+-0.02s  bw saved  29.5%  storage saved  29.7%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 12.12+-0.08s  bw saved  22.8%  storage saved  24.7%
+sa-cdc    sent  34.56 MB  stored  34.41 MB  time 12.30+-0.08s  bw saved  27.9%  storage saved  29.7%
+== 3. key-server rate trade-off (honest upload time)
+trial 0 ce-fixed  sent= 37.04 MB ks=   0.0 KB storage= 36.87 MB time=0.70s chunks 606/803
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 0.93+-0.06s  bw saved   0.0%  storage saved   0.0%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 10.77+-0.02s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 0.82+-0.12s  bw saved   0.0%  storage saved   0.0%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 8.99+-0.18s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 0.72+-0.05s  bw saved   0.0%  storage saved   0.0%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 8.20+-0.23s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 0.77+-0.07s  bw saved   0.0%  storage saved   0.0%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 8.99+-0.26s  bw saved   0.0%  storage saved   0.0%
+== 4. link-speed sweep
+plain     sent  49.01 MB  stored  48.96 MB  time 41.94+-0.01s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 33.43+-0.64s  bw saved  24.4%  storage saved  24.7%
+ce-cdc    sent  34.56 MB  stored  34.41 MB  time 31.52+-0.43s  bw saved  29.5%  storage saved  29.7%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 41.72+-0.44s  bw saved  22.8%  storage saved  24.7%
+plain     sent  49.01 MB  stored  48.96 MB  time 9.79+-0.36s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 8.50+-0.09s  bw saved  24.4%  storage saved  24.7%
+ce-cdc    sent  34.56 MB  stored  34.41 MB  time 8.80+-0.02s  bw saved  29.5%  storage saved  29.7%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 16.19+-0.08s  bw saved  22.8%  storage saved  24.7%
+plain     sent  49.01 MB  stored  48.96 MB  time 5.36+-0.07s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 4.76+-0.06s  bw saved  24.4%  storage saved  24.7%
+ce-cdc    sent  34.56 MB  stored  34.41 MB  time 5.29+-0.02s  bw saved  29.5%  storage saved  29.7%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 12.77+-0.35s  bw saved  22.8%  storage saved  24.7%
+plain     sent  49.01 MB  stored  48.96 MB  time 1.64+-0.02s  bw saved   0.0%  storage saved   0.0%
+ce-fixed  sent  37.04 MB  stored  36.87 MB  time 1.97+-0.10s  bw saved  24.4%  storage saved  24.7%
+ce-cdc    sent  34.56 MB  stored  34.41 MB  time 2.80+-0.17s  bw saved  29.5%  storage saved  29.7%
+sa-fixed  sent  37.04 MB  stored  36.87 MB  time 9.66+-0.27s  bw saved  22.8%  storage saved  24.7%
+== 5. concurrent-upload race
+n=2 offset=0.0s fix=off chunks sent  256.0/128 wasted   8.0 MB  all done 1.03s  last client 1.03s
+n=2 offset=0.0s fix=on  chunks sent  128.0/128 wasted   0.0 MB  all done 1.01s  last client 1.01s
+n=4 offset=0.0s fix=off chunks sent  511.6/128 wasted  24.0 MB  all done 1.17s  last client 1.16s
+n=4 offset=0.0s fix=on  chunks sent  128.0/128 wasted   0.0 MB  all done 1.31s  last client 1.31s
+n=8 offset=0.0s fix=off chunks sent 1015.0/128 wasted  55.5 MB  all done 1.43s  last client 1.42s
+n=8 offset=0.0s fix=on  chunks sent  128.0/128 wasted   0.0 MB  all done 1.43s  last client 1.42s
+n=2 offset=0.1s fix=off chunks sent  238.6/128 wasted   6.9 MB  all done 0.99s  last client 0.88s
+n=2 offset=0.1s fix=on  chunks sent  128.0/128 wasted   0.0 MB  all done 0.94s  last client 0.84s
+n=2 offset=0.3s fix=off chunks sent  210.4/128 wasted   5.2 MB  all done 0.99s  last client 0.69s
+n=2 offset=0.3s fix=on  chunks sent  128.0/128 wasted   0.0 MB  all done 0.96s  last client 0.66s
+n=2 offset=0.6s fix=off chunks sent  169.6/128 wasted   2.6 MB  all done 0.97s  last client 0.37s
+n=2 offset=0.6s fix=on  chunks sent  128.0/128 wasted   0.0 MB  all done 0.98s  last client 0.38s
+n=2 offset=1.0s fix=off chunks sent  128.0/128 wasted   0.0 MB  all done 1.07s  last client 0.07s
+n=2 offset=1.0s fix=on  chunks sent  128.0/128 wasted   0.0 MB  all done 1.08s  last client 0.08s
+== 6. attack on server-aided encryption
+no-limit        3424 guesses in 30.3s =   113.2/s -> expected    11.0 min per victim (identities used: 1)
+single          3072 guesses in 30.0s =   102.3/s -> expected    12.2 min per victim (identities used: 1)
+sybil           3424 guesses in 30.3s =   113.2/s -> expected    11.0 min per victim (identities used: 107)
+sybil+global    3392 guesses in 30.0s =   113.0/s -> expected    11.1 min per victim (identities used: 106)
+narrow demo  range 197304-200000: found=199304 (true 199304) after 2016 guesses, 19.5s
+== ALL DONE

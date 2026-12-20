@@ -1,0 +1,192 @@
+{
+ "link_mbps": null,
+ "keyserver_rate": 100.0,
+ "dataset": {
+  "total_bytes": 51333720,
+  "overlap_pct": 31.04,
+  "users": 5,
+  "files": 40
+ },
+ "trials": {
+  "ce-fixed": [
+   {
+    "sent": 38837840,
+    "keyserver_bytes": 0,
+    "storage": 38666196,
+    "time": 0.7382293999835383,
+    "timing": {
+     "chunk": 0.017074799950933084,
+     "crypto": 0.4274406999174971,
+     "keyserver": 0.0,
+     "network": 0.28264789973036386
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      79
+     ],
+     "shared": [
+      212,
+      80
+     ]
+    }
+   },
+   {
+    "sent": 38837840,
+    "keyserver_bytes": 0,
+    "storage": 38666196,
+    "time": 0.9032661000383087,
+    "timing": {
+     "chunk": 0.02229349999106489,
+     "crypto": 0.5402403000625782,
+     "keyserver": 0.0,
+     "network": 0.32628650043625385
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      66
+     ],
+     "shared": [
+      212,
+      93
+     ]
+    }
+   }
+  ],
+  "sa-fixed": [
+   {
+    "sent": 38837840,
+    "keyserver_bytes": 836343,
+    "storage": 38666196,
+    "time": 8.863804299995536,
+    "timing": {
+     "chunk": 0.018217999837361276,
+     "crypto": 1.3193390997184906,
+     "keyserver": 7.21651060009026,
+     "network": 0.2966052998090163
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      79
+     ],
+     "shared": [
+      212,
+      80
+     ]
+    }
+   },
+   {
+    "sent": 38837840,
+    "keyserver_bytes": 836334,
+    "storage": 38666196,
+    "time": 9.12101440000697,
+    "timing": {
+     "chunk": 0.02062540006591007,
+     "crypto": 1.3865750999830198,
+     "keyserver": 7.351293800107669,
+     "network": 0.34726170005160384
+    },
+    "chunks_total": 803,
+    "chunks_uploaded": 606,
+    "per_kind": {
+     "unique": [
+      447,
+      447
+     ],
+     "shared_edited": [
+      144,
+      66
+     ],
+     "shared": [
+      212,
+      93
+     ]
+    }
+   }
+  ]
+ },
+ "summary": {
+  "ce-fixed": {
+   "sent": 38837840,
+   "keyserver_bytes": 0,
+   "storage": 38666196,
+   "time": 0.8207477500109235,
+   "time_sd": 0.11669856975337836,
+   "timing": {
+    "chunk": 0.019684149970998988,
+    "crypto": 0.48384049999003764,
+    "keyserver": 0.0,
+    "network": 0.30446720008330885
+   },
+   "per_kind": {
+    "unique": [
+     447,
+     447
+    ],
+    "shared_edited": [
+     144,
+     79
+    ],
+    "shared": [
+     212,
+     80
+    ]
+   },
+   "chunks": [
+    606,
+    803
+   ]
+  },
+  "sa-fixed": {
+   "sent": 38837840,
+   "keyserver_bytes": 836338.5,
+   "storage": 38666196,
+   "time": 8.992409350001253,
+   "time_sd": 0.18187500590775535,
+   "timing": {
+    "chunk": 0.019421699951635674,
+    "crypto": 1.3529570998507552,
+    "keyserver": 7.283902200098964,
+    "network": 0.32193349993031006
+   },
+   "per_kind": {
+    "unique": [
+     447,
+     447
+    ],
+    "shared_edited": [
+     144,
+     79
+    ],
+    "shared": [
+     212,
+     80
+    ]
+   },
+   "chunks": [
+    606,
+    803
+   ]
+  }
+ }
+}

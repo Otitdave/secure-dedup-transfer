@@ -1,0 +1,67 @@
+{
+ "config": {
+  "data": "../data",
+  "rate": 100.0,
+  "global_rate": 200.0,
+  "window": 30.0,
+  "batch": 32,
+  "out": "../results_new/attack_sa.json"
+ },
+ "search_space": 150001,
+ "victim": "E1000",
+ "scenarios": {
+  "no-limit": {
+   "tested": 3424,
+   "seconds": 30.258350199990673,
+   "rate_per_s": 113.15884631413432,
+   "found": null,
+   "correct": false,
+   "denied_requests": 0,
+   "identities": 1,
+   "expected_hours_one_victim": 0.18410820630308933
+  },
+  "single": {
+   "tested": 3072,
+   "seconds": 30.03858009999385,
+   "rate_per_s": 102.26848239077148,
+   "found": null,
+   "correct": false,
+   "denied_requests": 75,
+   "identities": 1,
+   "expected_hours_one_victim": 0.20371351696231094
+  },
+  "sybil": {
+   "tested": 3424,
+   "seconds": 30.252516600012314,
+   "rate_per_s": 113.18066676140941,
+   "found": null,
+   "correct": false,
+   "denied_requests": 0,
+   "identities": 107,
+   "expected_hours_one_victim": 0.18407271151830407
+  },
+  "sybil+global": {
+   "tested": 3392,
+   "seconds": 30.027585399977397,
+   "rate_per_s": 112.9627958697789,
+   "found": null,
+   "correct": false,
+   "denied_requests": 0,
+   "identities": 106,
+   "expected_hours_one_victim": 0.18442773181923192
+  }
+ },
+ "narrow_demo": {
+  "tested": 2016,
+  "seconds": 19.46452509998926,
+  "rate_per_s": 103.57303811132348,
+  "found": 199304,
+  "correct": true,
+  "denied_requests": 31,
+  "identities": 1,
+  "range": [
+   197304,
+   200000
+  ]
+ }
+}
